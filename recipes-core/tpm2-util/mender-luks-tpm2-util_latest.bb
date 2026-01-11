@@ -22,7 +22,6 @@ FILES:${PN} = "                                                 \
   ${systemd_unitdir}/system/mender-luks-tpm-key-watcher.service \
 "
 RDEPENDS:${PN} = " \
-  coreutils  \
   tpm2-tools \
 "
 

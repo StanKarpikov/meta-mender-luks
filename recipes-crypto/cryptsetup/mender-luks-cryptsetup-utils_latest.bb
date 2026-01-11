@@ -21,12 +21,9 @@ FILES:${PN}:class-native = "                                \
 "
 
 RDEPENDS:${PN} = "       \
-  bash                   \
-  coreutils              \
   cryptsetup             \
   mender-luks-cryptsetup \
   time                   \
-  util-linux             \
 "
 
 RDEPENDS:${PN}:append:class-native = " \

@@ -11,7 +11,6 @@ FILES:${PN}      = "                                \
                      ${sbindir}/mender-luks-util.sh \
                    "
 RDEPENDS:${PN}   = "            \
-                     coreutils  \
                      cracklib   \
                      cryptsetup \
                      jq         \

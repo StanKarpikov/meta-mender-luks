@@ -10,11 +10,9 @@ FILES:${PN} = " \
 "
 
 RDEPENDS:${PN} = " \
-  bash             \
-  coreutils        \
+  busybox          \
   cryptsetup       \
   kmod             \
-  util-linux       \
 "
 
 RECOMMENDS_${PN} = "    \

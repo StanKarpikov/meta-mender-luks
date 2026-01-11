@@ -5,9 +5,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 
 ################################################################################
 RDEPENDS:${PN} = "      \
-  coreutils             \
   mender-luks-tpm2-util \
-  util-linux            \
 "
 SRC_URI = "            \
   file://tpm-seal.sh   \
