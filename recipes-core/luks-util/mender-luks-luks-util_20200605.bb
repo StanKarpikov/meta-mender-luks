@@ -11,7 +11,7 @@ FILES:${PN}      = "                                \
                      ${sbindir}/mender-luks-util.sh \
                    "
 RDEPENDS:${PN}   = "            \
-                     coreutils  \
+                     ${@bb.utils.contains('DISTRO_FEATURES', 'busybox', 'busybox', 'coreutils', d)} \
                      cracklib   \
                      cryptsetup \
                      jq         \

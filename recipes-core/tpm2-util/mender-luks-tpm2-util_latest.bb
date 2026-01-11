@@ -22,7 +22,7 @@ FILES:${PN} = "                                                 \
   ${systemd_unitdir}/system/mender-luks-tpm-key-watcher.service \
 "
 RDEPENDS:${PN} = " \
-  coreutils  \
+  ${@bb.utils.contains('DISTRO_FEATURES', 'busybox', 'busybox', 'coreutils', d)} \
   tpm2-tools \
 "
 

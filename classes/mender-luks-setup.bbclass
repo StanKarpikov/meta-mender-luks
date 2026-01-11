@@ -17,8 +17,8 @@ python do_mender_luks_checks() {
   elif bb.utils.contains('MENDER_FEATURES_ENABLE', 'mender-image-ubi'  , True, False, d):
     bb.fatal("mender-luks does not currently support mender-image-ubi")
 
-  elif bb.utils.contains('MENDER_FEATURES_ENABLE', 'mender-uboot'      , True, False, d):
-    bb.fatal("mender-luks does not currently support mender-uboot")
+  # elif bb.utils.contains('MENDER_FEATURES_ENABLE', 'mender-uboot'      , True, False, d):
+  #   bb.fatal("mender-luks does not currently support mender-uboot")
 
   ##############################################################################
   if not bb.utils.contains('DISTRO_FEATURES', 'systemd', True, False, d):

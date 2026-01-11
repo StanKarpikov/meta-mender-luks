@@ -21,12 +21,12 @@ FILES:${PN}:class-native = "                                \
 "
 
 RDEPENDS:${PN} = "       \
-  bash                   \
-  coreutils              \
+  ${@bb.utils.contains('DISTRO_FEATURES', 'busybox', '', 'bash', d)} \
+  ${@bb.utils.contains('DISTRO_FEATURES', 'busybox', 'busybox', 'coreutils', d)} \
   cryptsetup             \
   mender-luks-cryptsetup \
   time                   \
-  util-linux             \
+  ${@bb.utils.contains('DISTRO_FEATURES', 'busybox', '', 'util-linux', d)} \
 "
 
 RDEPENDS:${PN}:append:class-native = " \
